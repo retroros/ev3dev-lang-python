@@ -16,11 +16,11 @@ Description: Python language bindings for ev3dev
  minimal Debian distribution optimized for the LEGO
  MINDSTORMS EV3.
 
-Package: micropython-ev3dev2
-Architecture: all
-Depends: ${misc:Depends}, micropython, micropython-lib
-Description: Python language bindings for ev3dev for MicroPython
- This package is a pure Python binding to the peripheral
- devices on hardware that is supported by ev3dev.org - a
- minimal Debian distribution optimized for the LEGO
- MINDSTORMS EV3. This package is designed to run on MicroPython.
+#Package: micropython-ev3dev2
+#Architecture: all
+#Depends: ${misc:Depends}, micropython, micropython-lib
+#Description: Python language bindings for ev3dev for MicroPython
+# This package is a pure Python binding to the peripheral
+# devices on hardware that is supported by ev3dev.org - a
+# minimal Debian distribution optimized for the LEGO
+# MINDSTORMS EV3. This package is designed to run on MicroPython.
